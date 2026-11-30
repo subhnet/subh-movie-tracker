@@ -1,14 +1,14 @@
 # 🎬 Movie Tracker Statistics
 
-*Last Updated: 11/29/2026, 5:08:38 AM*
+*Last Updated: 11/30/2026, 5:47:07 AM*
 
 ---
 
 ## 🍿 Watched Movies
 
-- **Total Watched:** 708
-- **Rated:** 700
-- **Unrated:** 8
+- **Total Watched:** 711
+- **Rated:** 702
+- **Unrated:** 9
 - **Average Rating:** 7.01/10
 - **Rewatched:** 2
 
@@ -17,9 +17,9 @@
 - **10★**: 23 █████
 - **9★**: 39 ████████
 - **8★**: 169 ██████████████████████████████████
-- **7★**: 262 █████████████████████████████████████████████████████
+- **7★**: 263 █████████████████████████████████████████████████████
 - **6★**: 142 █████████████████████████████
-- **5★**: 41 █████████
+- **5★**: 42 █████████
 - **4★**: 15 ███
 - **3★**: 6 ██
 - **2★**: 1 █
@@ -40,28 +40,28 @@
 
 ### 📅 Watching Patterns
 
-- **Movies with watch dates:** 708
+- **Movies with watch dates:** 711
 - **Most active month:** 2020-05 (259 movies)
 
 **By Year:**
 - 2026: 101 movies
 - 2025: 69 movies
 - 2024: 66 movies
-- 2023: 46 movies
+- 2023: 47 movies
 - 2022: 37 movies
 - 2021: 45 movies
 - 2020: 333 movies
-- 2018: 2 movies
+- 2018: 3 movies
 - 2014: 1 movies
 - 2012: 1 movies
 - 2003: 1 movies
-- 1970: 6 movies
+- 1970: 7 movies
 
 ## 📝 Want to Watch
 
-- **Total on Watchlist:** 237
+- **Total on Watchlist:** 242
 - **Pre-rated:** 0
-- **Completion Rate:** 74.9%
+- **Completion Rate:** 74.6%
 
 ## 📺 TV Shows
 
@@ -79,9 +79,9 @@
 
 ## 📊 Overall Summary
 
-- **Total Tracked Content:** 1086
-- **Movies Watched:** 708
-- **Movies to Watch:** 237
+- **Total Tracked Content:** 1094
+- **Movies Watched:** 711
+- **Movies to Watch:** 242
 - **TV Shows:** 141
 - **Overall Average Rating:** 7.01/10
 
