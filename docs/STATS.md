@@ -1,15 +1,15 @@
 # 🎬 Movie Tracker Statistics
 
-*Last Updated: 12/2/2026, 7:46:07 PM*
+*Last Updated: 12/3/2026, 11:20:31 PM*
 
 ---
 
 ## 🍿 Watched Movies
 
-- **Total Watched:** 711
-- **Rated:** 702
+- **Total Watched:** 712
+- **Rated:** 703
 - **Unrated:** 9
-- **Average Rating:** 7.01/10
+- **Average Rating:** 7/10
 - **Rewatched:** 2
 
 ### Rating Distribution
@@ -19,7 +19,7 @@
 - **8★**: 169 ██████████████████████████████████
 - **7★**: 263 █████████████████████████████████████████████████████
 - **6★**: 142 █████████████████████████████
-- **5★**: 42 █████████
+- **5★**: 43 █████████
 - **4★**: 15 ███
 - **3★**: 6 ██
 - **2★**: 1 █
@@ -40,11 +40,11 @@
 
 ### 📅 Watching Patterns
 
-- **Movies with watch dates:** 711
+- **Movies with watch dates:** 712
 - **Most active month:** 2020-05 (259 movies)
 
 **By Year:**
-- 2026: 101 movies
+- 2026: 102 movies
 - 2025: 69 movies
 - 2024: 66 movies
 - 2023: 47 movies
@@ -79,11 +79,11 @@
 
 ## 📊 Overall Summary
 
-- **Total Tracked Content:** 1094
-- **Movies Watched:** 711
+- **Total Tracked Content:** 1095
+- **Movies Watched:** 712
 - **Movies to Watch:** 242
 - **TV Shows:** 141
-- **Overall Average Rating:** 7.01/10
+- **Overall Average Rating:** 7/10
 
 ---
 

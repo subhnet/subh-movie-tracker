@@ -1,8 +1,9 @@
 {
  "username": "subhnet",
- "counts": {"watched":711,"wants":242,"shows":141},
+ "counts": {"watched":712,"wants":242,"shows":141},
  "movies": {
   "watched": [
+    {"plays":1,"last_watched_at":"2026-12-03T04:52:00.000Z","movie":{"title":"Jailer 2","year":2026,"ids":{"trakt":998248,"imdb":"tt33318732","tmdb":1234139}}},
     {"plays":1,"last_watched_at":"2026-11-23T17:36:00.000Z","movie":{"title":"Heart of the Beast","year":2026,"ids":{"trakt":1025172,"imdb":"tt7526136","tmdb":1263337}}},
     {"plays":1,"last_watched_at":"2026-11-17T14:57:00.000Z","movie":{"title":"Baththa","year":2026,"ids":{"trakt":1243557,"imdb":"tt44090278","tmdb":1515692}}},
     {"plays":1,"last_watched_at":"2026-11-14T20:38:00.000Z","movie":{"title":"Good Will Hunting","year":1997,"ids":{"trakt":383,"imdb":"tt0119217","tmdb":489}}},
@@ -716,6 +717,7 @@
     {"plays":1,"last_watched_at":"1970-01-01T00:00:00.000Z","movie":{"title":"Ballerina","year":2025,"ids":{"trakt":392717,"imdb":"tt7181546","tmdb":541671}}}
   ],
   "history": [
+    {"id":1000003703328,"watched_at":"2026-12-03T04:52:00.000Z","movie":{"title":"Jailer 2","year":2026,"ids":{"trakt":998248,"imdb":"tt33318732","tmdb":1234139}}},
     {"id":1000001727009,"watched_at":"2026-11-23T17:36:00.000Z","movie":{"title":"Heart of the Beast","year":2026,"ids":{"trakt":1025172,"imdb":"tt7526136","tmdb":1263337}}},
     {"id":1000000465234,"watched_at":"2026-11-17T14:57:00.000Z","movie":{"title":"Baththa","year":2026,"ids":{"trakt":1243557,"imdb":"tt44090278","tmdb":1515692}}},
     {"id":14634161189,"watched_at":"2026-11-14T20:38:00.000Z","movie":{"title":"Good Will Hunting","year":1997,"ids":{"trakt":383,"imdb":"tt0119217","tmdb":489}}},
@@ -1431,6 +1433,7 @@
     {"id":1000002933683,"watched_at":"1970-01-01T00:00:00.000Z","movie":{"title":"Before Sunrise","year":1995,"ids":{"trakt":46,"imdb":"tt0112471","tmdb":76}}}
   ],
   "ratings": [
+    {"rating":5,"rated_at":"2026-12-03T04:52:12.000Z","movie":{"title":"Jailer 2","year":2026,"ids":{"trakt":998248,"imdb":"tt33318732","tmdb":1234139}}},
     {"rating":7,"rated_at":"2026-11-29T17:54:34.000Z","movie":{"title":"Ratsasan","year":2018,"ids":{"trakt":258271,"imdb":"tt7060344","tmdb":412862}}},
     {"rating":5,"rated_at":"2026-11-29T17:54:13.000Z","movie":{"title":"Jailer","year":2023,"ids":{"trakt":752025,"imdb":"tt11663228","tmdb":937020}}},
     {"rating":7,"rated_at":"2026-11-23T17:36:48.000Z","movie":{"title":"Heart of the Beast","year":2026,"ids":{"trakt":1025172,"imdb":"tt7526136","tmdb":1263337}}},
