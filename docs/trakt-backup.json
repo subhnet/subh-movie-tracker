@@ -1,6 +1,6 @@
 {
  "username": "subhnet",
- "counts": {"watched":712,"wants":242,"shows":141},
+ "counts": {"watched":712,"wants":243,"shows":141},
  "movies": {
   "watched": [
     {"plays":1,"last_watched_at":"2026-12-03T04:52:00.000Z","movie":{"title":"Jailer 2","year":2026,"ids":{"trakt":998248,"imdb":"tt33318732","tmdb":1234139}}},
@@ -2138,6 +2138,7 @@
     {"rating":7,"rated_at":"2020-05-22T12:00:00.000Z","movie":{"title":"Don","year":2006,"ids":{"trakt":10693,"imdb":"tt0461936","tmdb":17501}}}
   ],
   "watchlist": [
+    {"listed_at":"2026-12-04T01:10:36.000Z","movie":{"title":"Scene","year":2026,"ids":{"trakt":1147086,"imdb":"tt38192494","tmdb":1402181}}},
     {"listed_at":"2026-11-29T17:56:15.000Z","movie":{"title":"Frankenstein","year":2025,"ids":{"trakt":854887,"imdb":"tt1312221","tmdb":1062722}}},
     {"listed_at":"2026-11-29T10:57:52.000Z","movie":{"title":"Backrooms","year":2026,"ids":{"trakt":870815,"imdb":"tt26657236","tmdb":1083381}}},
     {"listed_at":"2026-11-29T10:57:42.000Z","movie":{"title":"Clayface","year":2026,"ids":{"trakt":1146041,"imdb":"tt34890576","tmdb":1400940}}},
