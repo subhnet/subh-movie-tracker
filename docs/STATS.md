@@ -1,6 +1,6 @@
 # 🎬 Movie Tracker Statistics
 
-*Last Updated: 12/6/2026, 5:26:22 AM*
+*Last Updated: 12/7/2026, 5:48:32 AM*
 
 ---
 
@@ -59,9 +59,9 @@
 
 ## 📝 Want to Watch
 
-- **Total on Watchlist:** 243
+- **Total on Watchlist:** 244
 - **Pre-rated:** 0
-- **Completion Rate:** 74.6%
+- **Completion Rate:** 74.5%
 
 ## 📺 TV Shows
 
@@ -74,14 +74,14 @@
 1. **Scam 1992 - The Harshad Mehta Story** - 10★
 2. **Friends** - 10★
 3. **Breaking Bad** - 10★
-4. **Presumed Innocent** - 9★
-5. **Fullmetal Alchemist: Brotherhood** - 9★
+4. **Panchayat** - 9★
+5. **Presumed Innocent** - 9★
 
 ## 📊 Overall Summary
 
-- **Total Tracked Content:** 1096
+- **Total Tracked Content:** 1097
 - **Movies Watched:** 712
-- **Movies to Watch:** 243
+- **Movies to Watch:** 244
 - **TV Shows:** 141
 - **Overall Average Rating:** 7/10
 

@@ -1,6 +1,6 @@
 {
  "username": "subhnet",
- "counts": {"watched":712,"wants":243,"shows":141},
+ "counts": {"watched":712,"wants":244,"shows":141},
  "movies": {
   "watched": [
     {"plays":1,"last_watched_at":"2026-12-03T04:52:00.000Z","movie":{"title":"Jailer 2","year":2026,"ids":{"trakt":998248,"imdb":"tt33318732","tmdb":1234139}}},
@@ -2138,6 +2138,7 @@
     {"rating":7,"rated_at":"2020-05-22T12:00:00.000Z","movie":{"title":"Don","year":2006,"ids":{"trakt":10693,"imdb":"tt0461936","tmdb":17501}}}
   ],
   "watchlist": [
+    {"listed_at":"2026-12-06T06:04:20.000Z","movie":{"title":"Dalimb","year":2026,"ids":{"trakt":1358322,"imdb":"tt40415766","tmdb":1645554}}},
     {"listed_at":"2026-12-04T01:10:36.000Z","movie":{"title":"Scene","year":2026,"ids":{"trakt":1147086,"imdb":"tt38192494","tmdb":1402181}}},
     {"listed_at":"2026-11-29T17:56:15.000Z","movie":{"title":"Frankenstein","year":2025,"ids":{"trakt":854887,"imdb":"tt1312221","tmdb":1062722}}},
     {"listed_at":"2026-11-29T10:57:52.000Z","movie":{"title":"Backrooms","year":2026,"ids":{"trakt":870815,"imdb":"tt26657236","tmdb":1083381}}},
@@ -2385,6 +2386,7 @@
  },
  "shows": {
   "watched": [
+    {"plays":34,"last_watched_at":"2026-12-02T19:07:00.000Z","show":{"title":"Panchayat","year":2020,"ids":{"trakt":160028,"imdb":"tt12004706","tmdb":101352}}},
     {"plays":8,"last_watched_at":"2026-11-11T16:27:00.000Z","show":{"title":"VisionQuest","year":2026,"ids":{"trakt":199379,"imdb":"tt23112594","tmdb":213375}}},
     {"plays":10,"last_watched_at":"2026-11-02T04:00:00.000Z","show":{"title":"The Outsider","year":2020,"ids":{"trakt":154221,"imdb":"tt8550800","tmdb":84661}}},
     {"plays":8,"last_watched_at":"2026-11-02T03:58:00.000Z","show":{"title":"Presumed Innocent","year":2024,"ids":{"trakt":193143,"imdb":"tt17677860","tmdb":156933}}},
@@ -2428,7 +2430,6 @@
     {"plays":6,"last_watched_at":"2026-11-01T23:54:00.000Z","show":{"title":"Secret Invasion","year":2023,"ids":{"trakt":170566,"imdb":"tt13157618","tmdb":114472}}},
     {"plays":16,"last_watched_at":"2026-11-01T23:54:00.000Z","show":{"title":"Peacemaker","year":2022,"ids":{"trakt":169009,"imdb":"tt13146488","tmdb":110492}}},
     {"plays":228,"last_watched_at":"2026-11-01T23:54:00.000Z","show":{"title":"Friends","year":1994,"ids":{"trakt":1657,"imdb":"tt0108778","tmdb":1668}}},
-    {"plays":32,"last_watched_at":"2026-11-01T23:54:00.000Z","show":{"title":"Panchayat","year":2020,"ids":{"trakt":160028,"imdb":"tt12004706","tmdb":101352}}},
     {"plays":8,"last_watched_at":"2026-11-01T23:54:00.000Z","show":{"title":"Lanterns","year":2026,"ids":{"trakt":157599,"imdb":"tt26545992","tmdb":95350}}},
     {"plays":6,"last_watched_at":"2026-11-01T23:54:00.000Z","show":{"title":"Moon Knight","year":2022,"ids":{"trakt":151840,"imdb":"tt10234724","tmdb":92749}}},
     {"plays":12,"last_watched_at":"2026-11-01T23:54:00.000Z","show":{"title":"Loki","year":2021,"ids":{"trakt":146535,"imdb":"tt9140554","tmdb":84958}}},
@@ -2497,6 +2498,8 @@
     {"plays":41,"last_watched_at":"1970-01-01T00:00:00.000Z","show":{"title":"Money Heist","year":2017,"ids":{"trakt":118572,"imdb":"tt6468322","tmdb":71446}}}
   ],
   "history": [
+    {"id":14689410925,"watched_at":"2026-12-02T19:07:00.000Z","show":{"title":"Panchayat","year":2020,"ids":{"trakt":160028,"imdb":"tt12004706","tmdb":101352}},"season":5,"episode":2},
+    {"id":14689410861,"watched_at":"2026-12-02T19:07:00.000Z","show":{"title":"Panchayat","year":2020,"ids":{"trakt":160028,"imdb":"tt12004706","tmdb":101352}},"season":5,"episode":1},
     {"id":14624700867,"watched_at":"2026-11-11T16:27:00.000Z","show":{"title":"VisionQuest","year":2026,"ids":{"trakt":199379,"imdb":"tt23112594","tmdb":213375}},"season":1,"episode":8},
     {"id":14602934860,"watched_at":"2026-11-04T12:04:00.000Z","show":{"title":"VisionQuest","year":2026,"ids":{"trakt":199379,"imdb":"tt23112594","tmdb":213375}},"season":1,"episode":7},
     {"id":14602934806,"watched_at":"2026-11-04T12:04:00.000Z","show":{"title":"VisionQuest","year":2026,"ids":{"trakt":199379,"imdb":"tt23112594","tmdb":213375}},"season":1,"episode":6},
